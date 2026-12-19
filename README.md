@@ -593,6 +593,6 @@ Apache License 2.0.
 
 ## See also
 
-- [`quantlib-heston-calibration-stress-test`](https://github.com/cadottea/quantlib-heston-calibration-stress-test) — Heston calibration under hostile initialization — ~15.7x held-out RMSE reduction vs. plain LM, validated across 36+ seed/regime/engine combos.
+- [`quantlib-heston-calibration-stress-test`](https://github.com/cadottea/quantlib-heston-calibration-stress-test) — Heston calibration under hostile initialization — ~60x lower held-out pricing RMSE than plain LM in a 90-run sweep (3 held-out splits, 2 hostile initializations, 3 seeds, 5 configurations).
 - [`qcl-native-pack-001`](https://github.com/cadottea/qcl-native-pack-001) — Audited, Lean-compatible engine package for QuantConnect/Lean research workflows (contact-gated).
-- [`whisper-decoder-control-basin`](https://github.com/cadottea/whisper-decoder-control-basin) — Decoder-scoring intervention for whisper.cpp — 10-22% relative WER reduction, cross-model validated.
+- [`whisper-decoder-control-basin`](https://github.com/cadottea/whisper-decoder-control-basin) — Decoder-scoring intervention for whisper.cpp — 11-18% relative WER reduction on hard test subsets, small and medium models.
